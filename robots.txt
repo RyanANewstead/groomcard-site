@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ryananewstead.github.io/groomcard-site/sitemap.xml

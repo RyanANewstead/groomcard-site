@@ -1,0 +1,16 @@
+{
+  "name": "GroomCard",
+  "short_name": "GroomCard",
+  "description": "Remember every dog. Repeat every perfect groom.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100713",
+  "theme_color": "#100713",
+  "icons": [
+    {
+      "src": "assets/app-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
