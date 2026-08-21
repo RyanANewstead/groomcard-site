@@ -20,3 +20,7 @@ Public website for GroomCard, including:
 - Support URL: `/support/`
 
 The site is intentionally static, contains no advertising or analytics, and is published from the repository's `main` branch and root directory.
+
+## Android / Play Store
+
+There is no Android app in this repository. A Play Store readiness review (architecture port map, Play Console blockers, listing copy, and Data safety draft) is in [`docs/android-play-store-readiness.md`](docs/android-play-store-readiness.md). Starter Play icon: [`docs/play-store-assets/`](docs/play-store-assets/).
