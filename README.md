@@ -13,7 +13,7 @@ Public website for GroomCard, including:
 - `https://ryananewstead.github.io/groomcard-site/privacy/`
 - `https://ryananewstead.github.io/groomcard-site/support/`
 
-## App Store Connect URLs
+## App Store Connect and Google Play URLs
 
 - Marketing URL: site root
 - Privacy Policy URL: `/privacy/`
